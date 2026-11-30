@@ -56,7 +56,7 @@ export default function ServiceTandem() {
   return (
     <>
       <SEO
-        title="Tandem Skydive"
+        title="雙人跳傘 Tandem Skydive｜香港人泰國、中國跳傘體驗"
         description="Experience the thrill of tandem skydiving with Let's Skydive HK. No experience needed - jump with a certified instructor across Asia's best dropzones."
         path="/services/tandem-skydive"
       />

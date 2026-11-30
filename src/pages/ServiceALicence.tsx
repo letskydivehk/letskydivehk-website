@@ -56,7 +56,7 @@ export default function ServiceALicence() {
   return (
     <>
       <SEO
-        title="A-Licence Course"
+        title="A-Licence 跳傘牌照課程｜考取國際跳傘執照"
         description="Get your skydiving A-Licence with Let's Skydive HK. Comprehensive 25-jump training program to become a licensed solo skydiver."
         path="/services/a-licence"
       />

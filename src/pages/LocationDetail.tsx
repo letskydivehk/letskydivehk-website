@@ -112,7 +112,7 @@ export default function LocationDetail() {
   return (
     <div className="min-h-screen bg-background text-foreground relative">
       <SEO
-        title={`Skydiving in ${translatedName}`}
+        title={`${translatedName}跳傘 Skydiving in ${translatedName}`}
         description={`${translatedDesc?.slice(0, 150) || `Experience skydiving at ${translatedName}, ${translatedCity}, ${translatedCountry}`}`}
         path={`/location/${slug}`}
         image={location.image_url || undefined}
